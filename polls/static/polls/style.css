@@ -1,0 +1,16 @@
+li a {
+    color: rgb(249, 248, 242);
+}
+h3 {
+    font-style: italic;
+}
+body {
+    background-image: url('images/download.gif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
